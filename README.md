@@ -28,7 +28,7 @@ Here are some ideas to get you started:
 </h3>
 
 <p align="left">
-🌱 React Developer
+🌱 AI Research
 </p>
 
 
