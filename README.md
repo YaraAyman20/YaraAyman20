@@ -31,4 +31,8 @@ Here are some ideas to get you started:
 🌱 AI Research
 </p>
 
+<p align="left">
+🌸 <a href="https://yaraayman20.github.io/blog/"><b>My blogs</b></a>: papers & ideas on AI agents, explained simply
+</p>
+
 
