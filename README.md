@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="left">
-🌸 <a href="https://yaraayman20.github.io/blog/"><b>My blogs</b></a>: papers & ideas on AI agents, explained simply
+🌸 <a href="https://yaraayman20.github.io/blog/"><b>My blogs</b></a>
 </p>
 
 
