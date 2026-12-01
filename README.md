@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="left">
-🌸 <a href="https://yaraayman20.github.io/blog/"><b>My blogs</b></a>
+🌸 <a href="https://yaraayman20.github.io/blog/"><b>My Blog</b></a>
 </p>
 
 
